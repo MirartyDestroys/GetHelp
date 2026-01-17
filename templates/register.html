@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block register %}
+
+
+<section id="register">
+    <div class="container p-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-4">
+                <div class="card rounded shadow">
+                    <div class="card-body p-4">
+                        <form method="post">
+
+                            <div class="card-title text-center mb-4">
+                                <h1>Register</h1>
+                            </div>
+
+                            <div class="mb-2">
+                                {{ form.username_input (placeholder=form.username_input.label.text, class="form-center")}}
+                            </div>
+                            <div class="mb-2">
+                                {{ form.password_input (placeholder=form.password_input.label.text, class="form-center")}}
+                            </div>
+                            <div class="d-grid mb-2">
+                                {{ form.register_btn (placeholder=form.register_btn.label.text, class="btn
+                                btn-primary")}}
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
